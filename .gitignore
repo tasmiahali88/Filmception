@@ -1,0 +1,12 @@
+__pycache__/ 
+*.pyc 
+.env 
+venv/ 
+audio/ 
+*.pth 
+*.pkl 
+tokenizer/ 
+tokenizer.zip 
+*.tsv 
+plot_summaries.txt 
+*.csv 
